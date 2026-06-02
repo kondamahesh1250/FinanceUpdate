@@ -1,0 +1,95 @@
+/* Container */
+.records-container {
+  padding: 20px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Form */
+.record-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.record-form input,
+.record-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.record-form button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.record-form button:hover {
+  background: #2563eb;
+}
+
+/* Records Grid */
+.records-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* Record Card */
+.record-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.record-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Income / Expense colors */
+.records-income {
+  color: #22c55e;
+}
+
+.records-expense {
+  color: #ef4444;
+}
+
+/* Delete button */
+.delete-btn {
+  margin-top: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Read-only message */
+.readonly-msg {
+  margin-top: 20px;
+  color: #6b7280;
+  font-style: italic;
+}

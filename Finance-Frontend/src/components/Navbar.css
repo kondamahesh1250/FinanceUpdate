@@ -1,0 +1,56 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f2937;
+  padding: 12px 30px;
+  color: white;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* Links section */
+.navbar-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.navbar-links a:hover {
+  color: #38bdf8;
+}
+
+/* Auth section */
+.navbar-auth a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+.navbar-auth a:hover {
+  color: #38bdf8;
+}
+
+/* Logout button */
+.logout-btn {
+  padding: 6px 12px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

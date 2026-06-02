@@ -1,0 +1,67 @@
+/* Container */
+.dashboard-container {
+  padding: 20px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* Title */
+.dashboard-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Cards Layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Card Variants */
+.income {
+  background: #22c55e;
+}
+
+.expense {
+  background: #ef4444;
+}
+
+.balance {
+  background: #3b82f6;
+}
+
+/* Chart */
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Viewer Message */
+.viewer-msg {
+  margin-top: 20px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+}
